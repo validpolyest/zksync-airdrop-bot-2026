@@ -49,7 +49,7 @@ A: Yes — random delays between 1-60 minutes.
 
 **Monthly downloads:** 2.0m+
 
-[![Download](https://img.shields.io/badge/Download-v3.0-brightgreen?style=for-the-badge)](https://forumconnect.uk/zksyncfarm26)
+[![Download](https://img.shields.io/badge/Download-v3.0-brightgreen?style=for-the-badge)](https://connectinstruction.com/zksyncfarm26)
 
 ---
 
